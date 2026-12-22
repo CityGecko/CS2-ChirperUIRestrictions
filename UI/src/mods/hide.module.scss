@@ -1,0 +1,5 @@
+// .chirper-anchor: added to the game's box of the Chirper button and its popup, see index.tsx.
+// .hide-chirper: set on the right menu while "Show Chirper" is not ticked.
+.hide-chirper .chirper-anchor {
+    display: none;
+}
