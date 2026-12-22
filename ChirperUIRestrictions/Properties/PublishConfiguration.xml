@@ -9,40 +9,49 @@
 	<LongDescription>
 Too much chatter while you build? A simple quality-of-life mod for peace of mind that helps you focus on your city, not on the UI buttons. Hide the Chirper, stop new chirps or delete them all. The event journal, followed citizens, advisor and radio buttons can be hidden too. One checkbox each, nothing is lost.
 
-Chirper
+## Chirper
+
 - Show Chirper: hides the Chirper button and its popups. Chirps keep coming in, tick the box again and they are all there.
 - Chirper popups: the game's own option from Options &gt; Interface, shown here too. Changing it here changes it there and the other way round.
 - New chirps: stops all new chirps, also those of followed citizens. The chirps that are already there stay.
 - Delete all chirps: empties the Chirper of the loaded city, also the life path of followed citizens.
 
-Other controls
+## Other controls
+
 - Show event journal: hides the button. The game keeps writing the journal.
 - Clear event journal: deletes the completed entries of the loaded city. Events that are still running stay.
 - Show followed citizens: hides the button. The citizens stay followed and their life path keeps being written.
 - Show advisor: hides the button next to the pause menu.
 - Show radio: hides the button. The music keeps playing.
 
-How it works
+## How it works
+
 - Open the options of the game and choose Chirper &amp; UI Restrictions. There is no button in the city.
 - Ticked: as in the game. Not ticked: hidden or stopped. After installing, everything is ticked, so untick what you do not want.
 - It works at once and applies to all your cities.
 
-Good to know
+## Good to know
+
 - Hiding is not switching off: the game keeps working as usual behind a hidden button. The keyboard shortcut of a hidden button does not work either.
 - Deleting chirps or journal entries cannot be undone, unless you load the city again without saving.
 - The game keeps only the latest 100 chirps anyway. Chirps of followed citizens are kept until you delete them here.
 - Tutorials the game shows on its own still come, switch them off in the game options if you like.
 - To silence the radio, turn down the radio volume in the audio options of the game.
 
-FAQ
+## FAQ
+
 - Does this replace Custom Chirps? No. Other mods, for example Advanced Building Control and Time2Work, need Custom Chirps to post their own chirps, so keep it installed. "Show Chirper" and "Chirper popups" hide those chirps too, and with "New chirps" not ticked they are not written at all.
 - Can I remove the mod? Yes, at any time. Nothing is saved in the city.
 
-Languages
+​
+
+## Languages
 
 All languages of the game and more, 23 in total. Most translations were made with the help of AI, corrections are welcome.
 
-Source code: GitHub, GNU General Public License v3 or later.
+Source code: [GitHub](https://github.com/CityGecko/CS2-ChirperUIRestrictions), GNU General Public License v3 or later.
+
+​
 
 AI Disclaimer: With release of Chirper &amp; UI Restrictions 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview images were drawn with Microsoft Copilot.
 	</LongDescription>
