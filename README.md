@@ -1,6 +1,11 @@
+## Note on AI assistance
+Parts of this mod were developed with the help of AI (Claude by Anthropic). All changes are reviewed and tested in the game by the author before a release.
+
 # Chirper & UI Restrictions (Cities: Skylines II)
 
 Hide the Chirper, stop new chirps or delete them all. The event journal, followed citizens, advisor and radio buttons can be hidden too. Options page only, applies to all cities and works at once. Ticked means as in the game.
+
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173485/Windows)
 
 ## Chirper
 
