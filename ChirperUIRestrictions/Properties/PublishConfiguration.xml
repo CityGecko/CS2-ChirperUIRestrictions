@@ -43,15 +43,13 @@ Too much chatter while you build? A simple quality-of-life mod for peace of mind
 - Does this replace Custom Chirps? No. Other mods, for example Advanced Building Control and Time2Work, need Custom Chirps to post their own chirps, so keep it installed. "Show Chirper" and "Chirper popups" hide those chirps too, and with "New chirps" not ticked they are not written at all.
 - Can I remove the mod? Yes, at any time. Nothing is saved in the city.
 
-​
-
 ## Languages
 
 All languages of the game and more, 23 in total. Most translations were made with the help of AI, corrections are welcome.
 
-Source code: [GitHub](https://github.com/CityGecko/CS2-ChirperUIRestrictions), GNU General Public License v3 or later.
-
 ​
+
+Source code: [GitHub](https://github.com/CityGecko/CS2-ChirperUIRestrictions), GNU General Public License v3 or later.
 
 AI Disclaimer: With release of Chirper &amp; UI Restrictions 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview images were drawn with Microsoft Copilot.
 	</LongDescription>
