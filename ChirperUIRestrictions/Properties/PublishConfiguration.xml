@@ -7,7 +7,7 @@
 	<ShortDescription Value="Hide the Chirper, stop or delete chirps, hide the journal, advisor and radio buttons" />
 	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
 	<LongDescription>
-Too much chatter while you build? Hide the Chirper, stop new chirps or delete them all. The event journal, followed citizens, advisor and radio buttons can be hidden too. One checkbox each, nothing is lost.
+Too much chatter while you build? A simple quality-of-life mod for peace of mind that helps you focus on your city, not on the UI buttons. Hide the Chirper, stop new chirps or delete them all. The event journal, followed citizens, advisor and radio buttons can be hidden too. One checkbox each, nothing is lost.
 
 Chirper
 - Show Chirper: hides the Chirper button and its popups. Chirps keep coming in, tick the box again and they are all there.
